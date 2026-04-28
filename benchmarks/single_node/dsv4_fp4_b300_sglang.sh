@@ -103,7 +103,7 @@ if [ "${DP_ATTENTION}" = "true" ]; then
             export SGLANG_OPT_DEEPGEMM_MEGA_MOE_NUM_MAX_TOKENS_PER_RANK=8320
             CUDA_GRAPH_MAX_BS=1056
             MAX_RUNNING_REQUESTS=8448
-            MEM_FRACTION_STATIC=0.835
+            MEM_FRACTION_STATIC=0.8
             SWA_FULL_TOKENS_RATIO=0.075
             TOKENIZER_WORKER_NUM=8
         fi
